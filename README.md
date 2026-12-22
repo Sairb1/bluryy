@@ -1,6 +1,7 @@
 <div align="center">
 
-<img width="1774" height="887" alt="ChatGPT Image May 17, 2026, 01_34_49 PM" src="https://github.com/user-attachments/assets/0c3bd6d7-a0cb-412e-85ca-105a4c4969bb" />
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/c8740214-a9fa-4a86-9d52-748cf4a9db50" />
+
 
 <img src="https://img.shields.io/badge/BlurryAnimations-v2.9-blueviolet?style=for-the-badge&logo=android" alt="BlurryAnimations"/>
 <br/>
