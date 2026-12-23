@@ -1,25 +1,20 @@
 # ============================================================
 # BlurryAnimations - system.prop
-# Only Blur + Animation + Wallpaper flags
-# ============================================================
 # --- Background Blur ---
 ro.oplus.lightos=false
 ro.oplus.lightos.ams=false
 ro.surface_flinger.supports_background_blur=1
 ro.surface_flinger.media_panel_bg_blur=1
-ro.oplus.gaussianlevel=2
 ro.oplus.display.disable.volume_blur=0
 ro.sf.blurs_are_caro=1
 ro.sf.blurs_are_expensive=0
-disable_window_blurs=1
-# --- Animation Level ---
+disable_window_blurs=0
 persist.sys.oplus.anim_level=2
 persist.sys.oplus.systemui.dynamic_blur=true
 ro.oplus.animationlevel=2
 ro.launcher.blur.appLaunch=0
 vendor.display.enable_rounded_corner=1
-# --- Wallpaper & Wallpaper Animation ---
 persist.sys.wallpaperanimation.enable=true
-ro.oplus.ltw.ability_level=full
 oplus_customize_settings_zoom_wallpaper_enable=1
 persist.sys.oplus.upgrade_anim_level=2
+ro.oplus.fusionlight=true
