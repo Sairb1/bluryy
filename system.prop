@@ -18,3 +18,4 @@ persist.sys.wallpaperanimation.enable=true
 oplus_customize_settings_zoom_wallpaper_enable=1
 persist.sys.oplus.upgrade_anim_level=2
 ro.oplus.fusionlight=true
+persist.sys.oost.launcher_dock_blur=1
